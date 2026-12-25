@@ -15,3 +15,14 @@ I run a Kubernetes cluster at home and make [YouTube videos](https://www.youtube
 - [Hermes](https://mitchross.github.io/talos-argocd-proxmox/domains/ai-gpu/hermes-how-i-work/): how I use an always-on AI agent to help run the cluster and write code.
 - [Local LLMs](https://mitchross.github.io/talos-argocd-proxmox/domains/ai-gpu/): a guide to the model server, chat UI, and agents I run on my own hardware.
 - [Homelab Rack Planner](https://homelab.vanillax.me): plan a 10-inch rack in the browser.
+
+#### Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <img alt="GitHub stats" src="./profile/stats-light.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+  <img alt="Top languages" src="./profile/top-langs-light.svg">
+</picture>
