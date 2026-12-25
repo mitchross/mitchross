@@ -1,21 +1,20 @@
-### Hi, I'm Mitch 👋
+I run a Kubernetes cluster at home and make [YouTube videos](https://www.youtube.com/@mitchrosslab) about how it works.
 
-I build a GitOps homelab: Talos and Argo CD on Proxmox, local AI on two RTX 3090s with vLLM, and apps that run on hardware I own.
+**[talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox)** is my main repo. It holds the whole live cluster: Talos, Argo CD, and Cilium on Proxmox and a few mini PCs, plus the config for every app and its backups. Read it, copy it, or start with the [docs](https://mitchross.github.io/talos-argocd-proxmox/).
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Talos](https://img.shields.io/badge/Talos-FF7300?logo=talos&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
-![Cilium](https://img.shields.io/badge/Cilium-F8C517?logo=cilium&logoColor=black)
+#### Videos
 
-#### Projects
+- [Full rebuild, GitOps, DNS, and backups](https://www.youtube.com/watch?v=0z7s9kBA2V4) (2026). I destroy the cluster, rebuild it, and restore the data. Code: [talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox)
+- [Part 3: Sidero Omni and Talos on Proxmox](https://www.youtube.com/watch?v=PxnzfzkU6OU). Code: [sidero-omni-talos-proxmox-starter](https://github.com/mitchross/sidero-omni-talos-proxmox-starter)
+- [Part 2: Talos, Proxmox, and Terraform](https://www.youtube.com/watch?v=iCk1hgDZXlA). Code: [talos-argocd-proxmox-starter](https://github.com/mitchross/talos-argocd-proxmox-starter)
+- [Part 1: Argo CD, Cilium, and k3s](https://www.youtube.com/watch?v=AY5mC5rDUcw). Code: [k3s-argocd-starter](https://github.com/mitchross/k3s-argocd-starter)
 
-- [talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox): my production GitOps homelab. [Docs](https://mitchross.github.io/talos-argocd-proxmox/)
-- [radar-ng](https://github.com/mitchross/radar-ng): hyper-local weather radar from NOAA data. Expo app with a Kubernetes and Temporal backend.
-- [sidero-omni-talos-proxmox-starter](https://github.com/mitchross/sidero-omni-talos-proxmox-starter): starter kit for self-hosted Omni, Talos, and Proxmox.
-- [k3s-argocd-starter](https://github.com/mitchross/k3s-argocd-starter): starter kit for k3s and Argo CD.
-- [multi_camera_dashboard](https://github.com/mitchross/multi_camera_dashboard): Flutter app to view RTSP streams.
-- [epever-solar-monitor](https://github.com/mitchross/epever-solar-monitor): monitoring for Epever MPPT solar charge controllers, with Prometheus metrics and a Grafana dashboard.
+#### Working on now
+
+- [radar-ng](https://github.com/mitchross/radar-ng): a weather radar app that runs on your own server and uses public NOAA data. Rust and Expo.
+- [Hermes](https://mitchross.github.io/talos-argocd-proxmox/domains/ai-gpu/hermes-how-i-work/): how I use an always-on AI agent to help run the cluster and write code.
+- [Local LLMs](https://mitchross.github.io/talos-argocd-proxmox/domains/ai-gpu/): a guide to the model server, chat UI, and agents I run on my own hardware.
+- [Homelab Rack Planner](https://homelab.vanillax.me): plan a 10-inch rack in the browser.
 
 #### Stats
 
