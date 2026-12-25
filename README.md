@@ -1,4 +1,6 @@
-I run a Kubernetes cluster at home and make [YouTube videos](https://www.youtube.com/@mitchrosslab) about how it works. The whole cluster is in a public Git repo, so you can read or copy any of it.
+I run a Kubernetes cluster at home and make [YouTube videos](https://www.youtube.com/@mitchrosslab) about how it works.
+
+**[talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox)** is my main repo. It holds the whole live cluster: Talos, Argo CD, and Cilium on Proxmox and a few mini PCs, plus every app I run and its backups. Read it, copy it, or start with the [docs](https://mitchross.github.io/talos-argocd-proxmox/).
 
 #### Videos
 
@@ -9,7 +11,6 @@ I run a Kubernetes cluster at home and make [YouTube videos](https://www.youtube
 
 #### Working on now
 
-- [talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox): the homelab. Talos, Argo CD, and Cilium on Proxmox and a few mini PCs. [Docs](https://mitchross.github.io/talos-argocd-proxmox/)
 - [radar-ng](https://github.com/mitchross/radar-ng): a weather radar app that runs on your own server and uses public NOAA data. Rust and Expo.
 - [Hermes](https://mitchross.github.io/talos-argocd-proxmox/domains/ai-gpu/hermes-how-i-work/): how I use an always-on AI agent to help run the cluster and write code.
 - [Local LLMs](https://mitchross.github.io/talos-argocd-proxmox/domains/ai-gpu/): a guide to the model server, chat UI, and agents I run on my own hardware.
