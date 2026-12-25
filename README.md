@@ -1,6 +1,6 @@
 I run a Kubernetes cluster at home and make [YouTube videos](https://www.youtube.com/@mitchrosslab) about how it works.
 
-**[talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox)** is my main repo. It holds the whole live cluster: Talos, Argo CD, and Cilium on Proxmox and a few mini PCs, plus every app I run and its backups. Read it, copy it, or start with the [docs](https://mitchross.github.io/talos-argocd-proxmox/).
+**[talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox)** is my main repo. It holds the whole live cluster: Talos, Argo CD, and Cilium on Proxmox and a few mini PCs, plus the config for every app and its backups. Read it, copy it, or start with the [docs](https://mitchross.github.io/talos-argocd-proxmox/).
 
 #### Videos
 
