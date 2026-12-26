@@ -6,6 +6,8 @@ I run a Kubernetes cluster at home and make [videos](https://www.youtube.com/@mi
 
 **[talos-argocd-proxmox](https://github.com/mitchross/talos-argocd-proxmox)** is my main repo. It holds the whole live cluster: Talos, Argo CD, and Cilium on Proxmox and a few mini PCs, plus the config for every app and its backups. Read it, copy it, or start with the [docs](https://mitchross.github.io/talos-argocd-proxmox/).
 
+Live from the cluster: [![Nodes](https://kromgo.vanillax.me/badges/nodes)](https://github.com/mitchross/talos-argocd-proxmox) [![Pods](https://kromgo.vanillax.me/badges/pods)](https://github.com/mitchross/talos-argocd-proxmox) [![Hermes tokens](https://kromgo.vanillax.me/badges/hermes_tokens)](https://github.com/mitchross/talos-argocd-proxmox) [![Solar energy made](https://kromgo.vanillax.me/badges/solar_total)](https://github.com/mitchross/talos-argocd-proxmox)
+
 ### Videos
 
 <table>
