@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mitch Ross&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 382, Total Commits  (last year) : 7013, Total PRs: 2399, Total Issues: 353, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 382, Total Commits  (last year) : 7025, Total PRs: 2417, Total Issues: 353, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 11.897526427522113;
+        stroke-dashoffset: 11.89752642259648;
       }
     }
   
