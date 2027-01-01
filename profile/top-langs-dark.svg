@@ -178,7 +178,7 @@
           data-testid="lang-progress"
           x="221.96999999999997"
           y="0"
-          width="11.26"
+          width="11.27"
           height="8"
           fill="#89e051"
         />
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="233.22999999999996"
+          x="233.23999999999998"
           y="0"
           width="17.36"
           height="8"
@@ -196,7 +196,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="240.58999999999997"
+          x="240.6"
           y="0"
           width="15.85"
           height="8"
@@ -206,7 +206,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.43999999999997"
+          x="246.45"
           y="0"
           width="13.55"
           height="8"
@@ -247,7 +247,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell 4.50%
+        Shell 4.51%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
